@@ -1,0 +1,12 @@
+
+torch
+transformers
+numpy
+matplotlib
+Pillow
+scikit-learn
+seaborn
+tqdm
+streamlit
+pyngrok
+gradio
